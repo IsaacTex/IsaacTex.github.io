@@ -166,7 +166,6 @@ nav ul li.selected a {
 nav ul li a:hover {
 	transition: all 0.1s ease-in;
 	top: -1px;
-	color: #5043be;
 }
 
 
